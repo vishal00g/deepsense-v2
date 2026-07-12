@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────
+# DeepSense v2 — .gitignore
+# ─────────────────────────────────────────────
+
+# Large model files (too big for GitHub)
+saved_models/
+*.h5
+*.pkl
+*.onnx
+
+# Large feature files
+features/
+*.npy
+
+# Dataset folders (too large)
+larger dataset/
+dataset/
+
+# Prediction history
+history.json
+prediction_history.json
+
+# Evaluation plots (auto-generated)
+evaluation_results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary files
+*.tmp
+*.log
+*.bak
